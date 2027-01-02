@@ -72,7 +72,6 @@ Lista | https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/iptvi
 [65] ALMA TV  
 [66] Radio 105 TV  
 [67] R101 TV  
-[68] BOM CHANNEL  
 [69] Deejay TV  
 [70] RadioItaliaTV  
 [158] RADIO KISS KISS TV  
